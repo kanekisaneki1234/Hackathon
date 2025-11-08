@@ -1,0 +1,100 @@
+{
+    "model_name": "Qwen/Qwen3-4B",
+    "timestamp": "20251108_200212",
+    "load_time_seconds": 73.13842373499938,
+    "inference_time_seconds": 182.03601953700127,
+    "avg_time_per_question": 12.135734635800084,
+    "num_questions": 15,
+    "results": [
+        {
+            "questionID": "ALG001",
+            "subject": "Algebra",
+            "question": "Solve for x: 3x + 5 = 14.",
+            "answer": "3"
+        },
+        {
+            "questionID": "ALG002",
+            "subject": "Algebra",
+            "question": "What is the value of x if 2x² = 50?",
+            "answer": "5"
+        },
+        {
+            "questionID": "ALG003",
+            "subject": "Algebra",
+            "question": "Simplify the expression: (2x + 3)(x - 4).",
+            "answer": "2x² - 8x + 3x - 12 = 2x² - 5x - 12"
+        },
+        {
+            "questionID": "ALG004",
+            "subject": "Algebra",
+            "question": "If f(x) = 2x + 1, find f(5).",
+            "answer": "11"
+        },
+        {
+            "questionID": "ALG005",
+            "subject": "Algebra",
+            "question": "What is the slope of the line 2y - 4x + 8 = 0?",
+            "answer": "The slope is \\boxed{2}."
+        },
+        {
+            "questionID": "GEO001",
+            "subject": "Geography",
+            "question": "What is the capital city of Japan?",
+            "answer": "Tokyo"
+        },
+        {
+            "questionID": "GEO002",
+            "subject": "Geography",
+            "question": "Name the longest river in the world.",
+            "answer": "The Nile River is often cited as the longest river in the world, though there is some debate about its length compared to the Amazon. However, according to the most recent measurements and scientific consensus, the Nile is generally recognized as the longest river."
+        },
+        {
+            "questionID": "GEO003",
+            "subject": "Geography",
+            "question": "Which continent is the Sahara Desert located in?",
+            "answer": "Africa"
+        },
+        {
+            "questionID": "GEO004",
+            "subject": "Geography",
+            "question": "What ocean lies on the east coast of Africa?",
+            "answer": "Indian Ocean"
+        },
+        {
+            "questionID": "GEO005",
+            "subject": "Geography",
+            "question": "Which country has the largest population in the world?",
+            "answer": "China"
+        },
+        {
+            "questionID": "HIS001",
+            "subject": "History",
+            "question": "Who was the first President of the United States?",
+            "answer": "The first President of the United States was George Washington. He served from 1789 to 1797."
+        },
+        {
+            "questionID": "HIS002",
+            "subject": "History",
+            "question": "In which year did World War II end?",
+            "answer": "The answer is 1945. World War II ended in 1945 when the Axis powers surrendered to the Allies."
+        },
+        {
+            "questionID": "HIS003",
+            "subject": "History",
+            "question": "Who discovered penicillin?",
+            "answer": "Alexander Fleming"
+        },
+        {
+            "questionID": "HIS004",
+            "subject": "History",
+            "question": "What ancient civilization built the pyramids?",
+            "answer": "The ancient Egyptians."
+        },
+        {
+            "questionID": "HIS005",
+            "subject": "History",
+            "question": "What was the name of the ship that sank in 1912 after hitting an iceberg?",
+            "answer": "Titanic"
+        }
+    ]
+}

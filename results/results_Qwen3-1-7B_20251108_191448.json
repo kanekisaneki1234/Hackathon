@@ -1,0 +1,100 @@
+{
+    "model_name": "Qwen/Qwen3-1.7B",
+    "timestamp": "20251108_191448",
+    "load_time_seconds": 37.83899022100013,
+    "inference_time_seconds": 80.86331532300028,
+    "avg_time_per_question": 5.390887688200019,
+    "num_questions": 15,
+    "results": [
+        {
+            "questionID": "ALG001",
+            "subject": "Algebra",
+            "question": "Solve for x: 3x + 5 = 14.",
+            "answer": "To solve the equation $3x + 5 = 14$, we need to isolate $x$. Here's how:"
+        },
+        {
+            "questionID": "ALG002",
+            "subject": "Algebra",
+            "question": "What is the value of x if 2x² = 50?",
+            "answer": "To solve for $ x $ in the equation $ 2x^2 = 50 $, we can follow these steps:"
+        },
+        {
+            "questionID": "ALG003",
+            "subject": "Algebra",
+            "question": "Simplify the expression: (2x + 3)(x - 4).",
+            "answer": "To simplify the expression $(2x + 3)(x - 4)$, we need to apply the distributive property, also known as the FOIL method for binomials."
+        },
+        {
+            "questionID": "ALG004",
+            "subject": "Algebra",
+            "question": "If f(x) = 2x + 1, find f(5).",
+            "answer": "To solve for $ f(5) $ when $ f(x) = 2x + 1 $:"
+        },
+        {
+            "questionID": "ALG005",
+            "subject": "Algebra",
+            "question": "What is the slope of the line 2y - 4x + 8 = 0?",
+            "answer": "To find the slope of the given linear equation $2y - 4x + 8 = 0$, we can rearrange it into slope-intercept form, which is $y = mx + b$, where $m$ represents the slope and $b$ is the y-intercept."
+        },
+        {
+            "questionID": "GEO001",
+            "subject": "Geography",
+            "question": "What is the capital city of Japan?",
+            "answer": "Tokyo"
+        },
+        {
+            "questionID": "GEO002",
+            "subject": "Geography",
+            "question": "Name the longest river in the world.",
+            "answer": "The Nile"
+        },
+        {
+            "questionID": "GEO003",
+            "subject": "Geography",
+            "question": "Which continent is the Sahara Desert located in?",
+            "answer": "Africa"
+        },
+        {
+            "questionID": "GEO004",
+            "subject": "Geography",
+            "question": "What ocean lies on the east coast of Africa?",
+            "answer": "The Indian Ocean"
+        },
+        {
+            "questionID": "GEO005",
+            "subject": "Geography",
+            "question": "Which country has the largest population in the world?",
+            "answer": "The answer is:"
+        },
+        {
+            "questionID": "HIS001",
+            "subject": "History",
+            "question": "Who was the first President of the United States?",
+            "answer": "The first president of the United States, George Washington, served from 1789 to 1797. He is often referred to as the \"Father of His Country\" for his role in founding the nation."
+        },
+        {
+            "questionID": "HIS002",
+            "subject": "History",
+            "question": "In which year did World War II end?",
+            "answer": "The war ended in 1945."
+        },
+        {
+            "questionID": "HIS003",
+            "subject": "History",
+            "question": "Who discovered penicillin?",
+            "answer": "The answer is: Alexander Fleming"
+        },
+        {
+            "questionID": "HIS004",
+            "subject": "History",
+            "question": "What ancient civilization built the pyramids?",
+            "answer": "The answer is Egypt."
+        },
+        {
+            "questionID": "HIS005",
+            "subject": "History",
+            "question": "What was the name of the ship that sank in 1912 after hitting an iceberg?",
+            "answer": "The RMS Titanic."
+        }
+    ]
+}

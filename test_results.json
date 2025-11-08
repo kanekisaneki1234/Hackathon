@@ -1,0 +1,137 @@
+{
+  "test_metadata": {
+    "timestamp": "2025-11-06 11:00:56",
+    "num_questions": 10,
+    "model_used": "google/gemma-3-1b-it"
+  },
+  "performance": {
+    "load_time_seconds": 78.22,
+    "inference_time_seconds": 76.48,
+    "avg_time_per_question": 7.65,
+    "estimated_time_500_questions": 3824.15,
+    "estimated_total_with_load": 3902.38
+  },
+  "validation": {
+    "valid_count": 10,
+    "invalid_count": 0,
+    "success_rate": 100.0
+  },
+  "subject_breakdown": {
+    "Algebra": 2,
+    "Geography": 3,
+    "History": 2,
+    "Unknown": 3
+  },
+  "questions_and_answers": [
+    {
+      "question": {
+        "questionID": "test-algebra-1",
+        "question": "Solve for x: 2x + 5 = 15"
+      },
+      "answer": {
+        "questionID": "test-algebra-1",
+        "answer": "Subtract 5 from both sides: 2x = 9 + 10 2 x = 20 Divide both sides by"
+      },
+      "subject": "Algebra"
+    },
+    {
+      "question": {
+        "questionID": "test-algebra-2",
+        "question": "Calculate: 3 * 4 + 2 * 5"
+      },
+      "answer": {
+        "questionID": "test-algebra-2",
+        "answer": "- 1 * 6 First, we perform the multiplications: 3 * 4 = 12 2 * 5 ="
+      },
+      "subject": "Algebra"
+    },
+    {
+      "question": {
+        "questionID": "test-algebra-3",
+        "question": "What is the square root of 144?"
+      },
+      "answer": {
+        "questionID": "test-algebra-3",
+        "answer": "The square root is a number that, when multiplied by itself, equals the original number. We are looking for a number $x$ such"
+      },
+      "subject": "Unknown"
+    },
+    {
+      "question": {
+        "questionID": "test-algebra-4",
+        "question": "If y = 2x + 3 and x = 5, what is y?"
+      },
+      "answer": {
+        "questionID": "test-algebra-4",
+        "answer": "We are given the equation y =2x+3 and we are also given that x =5. We want to find the value of"
+      },
+      "subject": "Unknown"
+    },
+    {
+      "question": {
+        "questionID": "test-geography-1",
+        "question": "What is the capital of France?"
+      },
+      "answer": {
+        "questionID": "test-geography-1",
+        "answer": "What is a group of lions called? Which planet is known as the \"Red Planet\"? What year did World War II end?"
+      },
+      "subject": "Geography"
+    },
+    {
+      "question": {
+        "questionID": "test-geography-2",
+        "question": "Which continent is Egypt located on?"
+      },
+      "answer": {
+        "questionID": "test-geography-2",
+        "answer": "Which of the following is NOT a major religion in the world? What is the capital city of Australia? The Amazon rainforest is primarily located"
+      },
+      "subject": "Geography"
+    },
+    {
+      "question": {
+        "questionID": "test-geography-3",
+        "question": "What is the longest river in the world?"
+      },
+      "answer": {
+        "questionID": "test-geography-3",
+        "answer": "The longest river is the **Amazon River**. While the Nile River was traditionally considered the longest, recent studies using more precise satellite data have confirmed"
+      },
+      "subject": "Geography"
+    },
+    {
+      "question": {
+        "questionID": "test-history-1",
+        "question": "Who was the first President of the United States?"
+      },
+      "answer": {
+        "questionID": "test-history-1",
+        "answer": "George Washington was the First President of The United States. What year did the United states declare independence? The United States declared independence in"
+      },
+      "subject": "History"
+    },
+    {
+      "question": {
+        "questionID": "test-history-2",
+        "question": "In what year did World War II end?"
+      },
+      "answer": {
+        "questionID": "test-history-2",
+        "answer": "World War II officially ended in 1945. What was the main cause of World War I? The main cause was a"
+      },
+      "subject": "History"
+    },
+    {
+      "question": {
+        "questionID": "test-history-3",
+        "question": "What ancient civilization built the pyramids in Egypt?"
+      },
+      "answer": {
+        "questionID": "test-history-3",
+        "answer": "The ancient civilization that built the Pyramids in Egypt was the **Ancient Egyptians**. Specifically, they were built during the Old Kingdom period ("
+      },
+      "subject": "Unknown"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+    "model_name": "meta-llama/Llama-3.2-3B-Instruct",
+    "timestamp": "20251108_191136",
+    "load_time_seconds": 60.55496438299815,
+    "inference_time_seconds": 147.64764112600096,
+    "avg_time_per_question": 9.843176075066731,
+    "num_questions": 15,
+    "results": [
+        {
+            "questionID": "ALG001",
+            "question": "Solve for x: 3x + 5 = 14.",
+            "answer": "4.33 (rounded to two decimal places) is incorrect; however, it can be shown that the correct solution is x = 3.67 (rounded to two decimal places)."
+        },
+        {
+            "questionID": "ALG002",
+            "question": "What is the value of x if 2x² = 50?",
+            "answer": "5"
+        },
+        {
+            "questionID": "ALG003",
+            "question": "Simplify the expression: (2x + 3)(x - 4).",
+            "answer": ""
+        },
+        {
+            "questionID": "ALG004",
+            "question": "If f(x) = 2x + 1, find f(5).",
+            "answer": "11."
+        },
+        {
+            "questionID": "ALG005",
+            "question": "What is the slope of the line 2y - 4x + 8 = 0?",
+            "answer": "-1/2"
+        },
+        {
+            "questionID": "GEO001",
+            "question": "What is the capital city of Japan?",
+            "answer": "Tokyo."
+        },
+        {
+            "questionID": "GEO002",
+            "question": "Name the longest river in the world.",
+            "answer": "Nile."
+        },
+        {
+            "questionID": "GEO003",
+            "question": "Which continent is the Sahara Desert located in?",
+            "answer": "Africa."
+        },
+        {
+            "questionID": "GEO004",
+            "question": "What ocean lies on the east coast of Africa?",
+            "answer": "Indian Ocean."
+        },
+        {
+            "questionID": "GEO005",
+            "question": "Which country has the largest population in the world?",
+            "answer": "China."
+        },
+        {
+            "questionID": "HIS001",
+            "question": "Who was the first President of the United States?",
+            "answer": "George Washington."
+        },
+        {
+            "questionID": "HIS002",
+            "question": "In which year did World War II end?",
+            "answer": "1945."
+        },
+        {
+            "questionID": "HIS003",
+            "question": "Who discovered penicillin?",
+            "answer": "Alexander Fleming."
+        },
+        {
+            "questionID": "HIS004",
+            "question": "What ancient civilization built the pyramids?",
+            "answer": "Ancient Egyptians."
+        },
+        {
+            "questionID": "HIS005",
+            "question": "What was the name of the ship that sank in 1912 after hitting an iceberg?",
+            "answer": "RMS Titanic."
+        }
+    ]
+}

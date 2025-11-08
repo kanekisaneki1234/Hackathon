@@ -1,0 +1,100 @@
+{
+    "model_name": "Qwen/Qwen3-4B",
+    "timestamp": "20251108_204155",
+    "load_time_seconds": 6.754056719997607,
+    "inference_time_seconds": 180.0423745549997,
+    "avg_time_per_question": 12.002824970333313,
+    "num_questions": 15,
+    "results": [
+        {
+            "questionID": "ALG001",
+            "subject": "Algebra",
+            "question": "Solve for x: 3x + 5 = 14.",
+            "answer": "3"
+        },
+        {
+            "questionID": "ALG002",
+            "subject": "Algebra",
+            "question": "What is the value of x if 2x² = 50?",
+            "answer": "x equals positive and negative five. So, x = ±5."
+        },
+        {
+            "questionID": "ALG003",
+            "subject": "Algebra",
+            "question": "Simplify the expression: (2x + 3)(x - 4).",
+            "answer": "2x² - 8x + 3x - 12 = 2x² -5x -12"
+        },
+        {
+            "questionID": "ALG004",
+            "subject": "Algebra",
+            "question": "If f(x) = 2x + 1, find f(5).",
+            "answer": "11"
+        },
+        {
+            "questionID": "ALG005",
+            "subject": "Algebra",
+            "question": "What is the slope of the line 2y - 4x + 8 = 0?",
+            "answer": "The slope is 2."
+        },
+        {
+            "questionID": "GEO001",
+            "subject": "Geography",
+            "question": "What is the capital city of Japan?",
+            "answer": "Tokyo"
+        },
+        {
+            "questionID": "GEO002",
+            "subject": "Geography",
+            "question": "Name the longest river in the world.",
+            "answer": "The Nile River is the longest river in the world."
+        },
+        {
+            "questionID": "GEO003",
+            "subject": "Geography",
+            "question": "Which continent is the Sahara Desert located in?",
+            "answer": "Africa"
+        },
+        {
+            "questionID": "GEO004",
+            "subject": "Geography",
+            "question": "What ocean lies on the east coast of Africa?",
+            "answer": "Indian Ocean"
+        },
+        {
+            "questionID": "GEO005",
+            "subject": "Geography",
+            "question": "Which country has the largest population in the world?",
+            "answer": "China"
+        },
+        {
+            "questionID": "HIS001",
+            "subject": "History",
+            "question": "Who was the first President of the United States?",
+            "answer": "George Washington. The answer is \"George Washington.\" (Note: This response includes a brief explanation but adheres to the user's instruction.) Wait, no! I need to make sure that my final answer only contains the answer and nothing else. Let me correct that."
+        },
+        {
+            "questionID": "HIS002",
+            "subject": "History",
+            "question": "In which year did World War II end?",
+            "answer": "1945"
+        },
+        {
+            "questionID": "HIS003",
+            "subject": "History",
+            "question": "Who discovered penicillin?",
+            "answer": "Alexander Fleming"
+        },
+        {
+            "questionID": "HIS004",
+            "subject": "History",
+            "question": "What ancient civilization built the pyramids?",
+            "answer": "Ancient Egypt. The pyramids were constructed by the people of Ancient Egypt, primarily during the Old Kingdom period (c. 2686–2181 BCE). These monumental structures served as tombs for pharaohs and their consorts, reflecting the religious beliefs and societal organization of the time."
+        },
+        {
+            "questionID": "HIS005",
+            "subject": "History",
+            "question": "What was the name of the ship that sank in 1912 after hitting an iceberg?",
+            "answer": "Titanic"
+        }
+    ]
+}

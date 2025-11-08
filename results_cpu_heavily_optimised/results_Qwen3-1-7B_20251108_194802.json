@@ -1,0 +1,100 @@
+{
+    "model_name": "Qwen/Qwen3-1.7B",
+    "timestamp": "20251108_194802",
+    "load_time_seconds": 3.075343136999436,
+    "inference_time_seconds": 262.1933264420004,
+    "avg_time_per_question": 17.47955509613336,
+    "num_questions": 15,
+    "results": [
+        {
+            "questionID": "ALG001",
+            "subject": "Algebra",
+            "question": "Solve for x: 3x + 5 = 14.",
+            "answer": ""
+        },
+        {
+            "questionID": "ALG002",
+            "subject": "Algebra",
+            "question": "What is the value of x if 2x² = 50?",
+            "answer": "50"
+        },
+        {
+            "questionID": "ALG003",
+            "subject": "Algebra",
+            "question": "Simplify the expression: (2x + 3)(x - 4).",
+            "answer": "4"
+        },
+        {
+            "questionID": "ALG004",
+            "subject": "Algebra",
+            "question": "If f(x) = 2x + 1, find f(5).",
+            "answer": "5"
+        },
+        {
+            "questionID": "ALG005",
+            "subject": "Algebra",
+            "question": "What is the slope of the line 2y - 4x + 8 = 0?",
+            "answer": "0"
+        },
+        {
+            "questionID": "GEO001",
+            "subject": "Geography",
+            "question": "What is the capital city of Japan?",
+            "answer": "Tokyo"
+        },
+        {
+            "questionID": "GEO002",
+            "subject": "Geography",
+            "question": "Name the longest river in the world.",
+            "answer": "The Nile is the longest river in the world."
+        },
+        {
+            "questionID": "GEO003",
+            "subject": "Geography",
+            "question": "Which continent is the Sahara Desert located in?",
+            "answer": "Africa"
+        },
+        {
+            "questionID": "GEO004",
+            "subject": "Geography",
+            "question": "What ocean lies on the east coast of Africa?",
+            "answer": "The Indian Ocean"
+        },
+        {
+            "questionID": "GEO005",
+            "subject": "Geography",
+            "question": "Which country has the largest population in the world?",
+            "answer": "The answer to the question is a single word."
+        },
+        {
+            "questionID": "HIS001",
+            "subject": "History",
+            "question": "Who was the first President of the United States?",
+            "answer": "The first president of the United States, George Washington, served from 1789 to 1797. He is often referred to as the \"Father of His Country\" for his role in founding the nation."
+        },
+        {
+            "questionID": "HIS002",
+            "subject": "History",
+            "question": "In which year did World War II end?",
+            "answer": "The war ended in 1945. This is the correct answer."
+        },
+        {
+            "questionID": "HIS003",
+            "subject": "History",
+            "question": "Who discovered penicillin?",
+            "answer": "The answer is: Alexander Fleming"
+        },
+        {
+            "questionID": "HIS004",
+            "subject": "History",
+            "question": "What ancient civilization built the pyramids?",
+            "answer": "The answer is Egypt."
+        },
+        {
+            "questionID": "HIS005",
+            "subject": "History",
+            "question": "What was the name of the ship that sank in 1912 after hitting an iceberg?",
+            "answer": "The RMS Titanic."
+        }
+    ]
+}

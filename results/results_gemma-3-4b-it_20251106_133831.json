@@ -1,0 +1,83 @@
+{
+    "model_name": "google/gemma-3-4b-it",
+    "timestamp": "20251106_133831",
+    "elapsed_time_seconds": 147.8344166609968,
+    "num_questions": 15,
+    "results": [
+        {
+            "questionID": "ALG001",
+            "question": "Solve for x: 3x + 5 = 14.",
+            "answer": "x = 3"
+        },
+        {
+            "questionID": "ALG002",
+            "question": "What is the value of x if 2x\u00b2 = 50?",
+            "answer": "x = \u00b1\u221a25 = \u00b15\nTherefore, x = 5 or x = -5."
+        },
+        {
+            "questionID": "ALG003",
+            "question": "Simplify the expression: (2x + 3)(x - 4).",
+            "answer": "The final answer is $\\boxed{2x^2 - 5x - 12}$"
+        },
+        {
+            "questionID": "ALG004",
+            "question": "If f(x) = 2x + 1, find f(5).",
+            "answer": "The final answer is $\\boxed{11}$"
+        },
+        {
+            "questionID": "ALG005",
+            "question": "What is the slope of the line 2y - 4x + 8 = 0?",
+            "answer": "-2\nExplanation:\nTo find the slope of the line, we need to rewrite the equation in slope-intercept form, which is y = mx + b, where m is the slope and b is the y-intercept.\nGiven equation: 2y - 4x + 8 = 0\n1. Subtract 2y from both sides: -4x + 8 = y\n2. Add 4x to both sides: 8 = y + 4x\n3. Subtract 4x from both sides: 8 - 4x = y\n4. Rewrite the equation as: y = -4x + 8\nNow the equation is in slope-intercept form (y = mx + b).\nComparing this to y = mx + b, we can see that the slope (m) is -4 and the y-intercept (b) is 8.\nHowever, the question asks for the slope of the line 2y - 4x + 8 = 0.\nLet's rewrite the equation in slope-intercept form:\n2y - 4x + 8 = 0\n2y = 4x - 8\ny = 2"
+        },
+        {
+            "questionID": "GEO001",
+            "question": "What is the capital city of Japan?",
+            "answer": "Tokyo"
+        },
+        {
+            "questionID": "GEO002",
+            "question": "Name the longest river in the world.",
+            "answer": "The Amazon River."
+        },
+        {
+            "questionID": "GEO003",
+            "question": "Which continent is the Sahara Desert located in?",
+            "answer": "Africa"
+        },
+        {
+            "questionID": "GEO004",
+            "question": "What ocean lies on the east coast of Africa?",
+            "answer": "The Indian Ocean."
+        },
+        {
+            "questionID": "GEO005",
+            "question": "Which country has the largest population in the world?",
+            "answer": "India"
+        },
+        {
+            "questionID": "HIS001",
+            "question": "Who was the first President of the United States?",
+            "answer": "George Washington"
+        },
+        {
+            "questionID": "HIS002",
+            "question": "In which year did World War II end?",
+            "answer": "1945"
+        },
+        {
+            "questionID": "HIS003",
+            "question": "Who discovered penicillin?",
+            "answer": "Alexander Fleming"
+        },
+        {
+            "questionID": "HIS004",
+            "question": "What ancient civilization built the pyramids?",
+            "answer": "The ancient Egyptians built the pyramids."
+        },
+        {
+            "questionID": "HIS005",
+            "question": "What was the name of the ship that sank in 1912 after hitting an iceberg?",
+            "answer": "The Titanic."
+        }
+    ]
+}

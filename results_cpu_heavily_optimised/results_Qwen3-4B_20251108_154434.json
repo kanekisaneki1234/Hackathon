@@ -1,0 +1,85 @@
+{
+    "model_name": "Qwen/Qwen3-4B",
+    "timestamp": "20251108_154434",
+    "load_time_seconds": 72.55384665200017,
+    "inference_time_seconds": 178.10764149100032,
+    "avg_time_per_question": 11.873842766066689,
+    "num_questions": 15,
+    "results": [
+        {
+            "questionID": "ALG001",
+            "question": "Solve for x: 3x + 5 = 14.",
+            "answer": "3"
+        },
+        {
+            "questionID": "ALG002",
+            "question": "What is the value of x if 2x² = 50?",
+            "answer": "-5 or 5"
+        },
+        {
+            "questionID": "ALG003",
+            "question": "Simplify the expression: (2x + 3)(x - 4).",
+            "answer": "2x^2 - 8x + 3x -12 = 2x^2 -5x -12"
+        },
+        {
+            "questionID": "ALG004",
+            "question": "If f(x) = 2x + 1, find f(5).",
+            "answer": "\\boxed{11}"
+        },
+        {
+            "questionID": "ALG005",
+            "question": "What is the slope of the line 2y - 4x + 8 = 0?",
+            "answer": "To find the slope, we can rewrite the equation in slope-intercept form (y = mx + b), where m is the slope."
+        },
+        {
+            "questionID": "GEO001",
+            "question": "What is the capital city of Japan?",
+            "answer": "The capital city of Japan is Tokyo."
+        },
+        {
+            "questionID": "GEO002",
+            "question": "Name the longest river in the world.",
+            "answer": "The Nile River is the longest river in the world, stretching approximately 6,650 kilometers (4,130 miles) from its source in Burundi to its delta in Egypt. However, there's some debate about whether the Amazon River is longer due to different methods of measuring and accounting for tributaries. Despite this controversy, the Nile is generally recognized as the longest river based on traditional measurements."
+        },
+        {
+            "questionID": "GEO003",
+            "question": "Which continent is the Sahara Desert located in?",
+            "answer": "Answer: Africa."
+        },
+        {
+            "questionID": "GEO004",
+            "question": "What ocean lies on the east coast of Africa?",
+            "answer": "Indian Ocean"
+        },
+        {
+            "questionID": "GEO005",
+            "question": "Which country has the largest population in the world?",
+            "answer": "China"
+        },
+        {
+            "questionID": "HIS001",
+            "question": "Who was the first President of the United States?",
+            "answer": "://"
+        },
+        {
+            "questionID": "HIS002",
+            "question": "In which year did World War II end?",
+            "answer": "World War II ended in 1945."
+        },
+        {
+            "questionID": "HIS003",
+            "question": "Who discovered penicillin?",
+            "answer": "Alexander Fleming"
+        },
+        {
+            "questionID": "HIS004",
+            "question": "What ancient civilization built the pyramids?",
+            "answer": "The ancient Egyptians."
+        },
+        {
+            "questionID": "HIS005",
+            "question": "What was the name of the ship that sank in 1912 after hitting an iceberg?",
+            "answer": "The RMS Titanic."
+        }
+    ]
+}

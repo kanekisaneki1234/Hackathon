@@ -1,0 +1,85 @@
+{
+    "model_name": "Qwen/Qwen3-0.6B",
+    "timestamp": "20251108_153856",
+    "load_time_seconds": 15.461481901999832,
+    "inference_time_seconds": 37.35439506900002,
+    "avg_time_per_question": 2.490293004600001,
+    "num_questions": 15,
+    "results": [
+        {
+            "questionID": "ALG001",
+            "question": "Solve for x: 3x + 5 = 14.",
+            "answer": "in box"
+        },
+        {
+            "questionID": "ALG002",
+            "question": "What is the value of x if 2x² = 50?",
+            "answer": "for example, 16"
+        },
+        {
+            "questionID": "ALG003",
+            "question": "Simplify the expression: (2x + 3)(x - 4).",
+            "answer": "?"
+        },
+        {
+            "questionID": "ALG004",
+            "question": "If f(x) = 2x + 1, find f(5).",
+            "answer": "__________"
+        },
+        {
+            "questionID": "ALG005",
+            "question": "What is the slope of the line 2y - 4x + 8 = 0?",
+            "answer": "__________"
+        },
+        {
+            "questionID": "GEO001",
+            "question": "What is the capital city of Japan?",
+            "answer": ""
+        },
+        {
+            "questionID": "GEO002",
+            "question": "Name the longest river in the world.",
+            "answer": "What is the answer?"
+        },
+        {
+            "questionID": "GEO003",
+            "question": "Which continent is the Sahara Desert located in?",
+            "answer": ": The Sahara Desert is located in Africa."
+        },
+        {
+            "questionID": "GEO004",
+            "question": "What ocean lies on the east coast of Africa?",
+            "answer": "The Indian Ocean."
+        },
+        {
+            "questionID": "GEO005",
+            "question": "Which country has the largest population in the world?",
+            "answer": "India"
+        },
+        {
+            "questionID": "HIS001",
+            "question": "Who was the first President of the United States?",
+            "answer": ":"
+        },
+        {
+            "questionID": "HIS002",
+            "question": "In which year did World War II end?",
+            "answer": "this is the year 1945."
+        },
+        {
+            "questionID": "HIS003",
+            "question": "Who discovered penicillin?",
+            "answer": "erubius"
+        },
+        {
+            "questionID": "HIS004",
+            "question": "What ancient civilization built the pyramids?",
+            "answer": "totem of beny"
+        },
+        {
+            "questionID": "HIS005",
+            "question": "What was the name of the ship that sank in 1912 after hitting an iceberg?",
+            "answer": "The Titanic"
+        }
+    ]
+}

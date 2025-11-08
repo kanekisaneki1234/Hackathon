@@ -1,0 +1,83 @@
+{
+    "model_name": "google/gemma-3-4b-it",
+    "timestamp": "20251108_143751",
+    "elapsed_time_seconds": 98.82602180100002,
+    "num_questions": 15,
+    "results": [
+        {
+            "questionID": "ALG001",
+            "question": "Solve for x: 3x + 5 = 14.",
+            "answer": "Solve for x: 3x + 5 = 14.\nTo solve for x in the equation 3x + 5 = 14, we"
+        },
+        {
+            "questionID": "ALG002",
+            "question": "What is the value of x if 2x\u00b2 = 50?",
+            "answer": "What is the value of x if 2x\u00b2 = 50?\n\nTo find the value of x, we need to solve the equation 2x\u00b2 = "
+        },
+        {
+            "questionID": "ALG003",
+            "question": "Simplify the expression: (2x + 3)(x - 4).",
+            "answer": "Simplify the expression: (2x + 3)(x - 4).\n\nTo simplify the expression (2x + 3)(x - 4), we use the"
+        },
+        {
+            "questionID": "ALG004",
+            "question": "If f(x) = 2x + 1, find f(5).",
+            "answer": "If f(x) = 2x + 1, find f(5).\n\nTo find f(5), we substitute x = 5 into the function f(x)"
+        },
+        {
+            "questionID": "ALG005",
+            "question": "What is the slope of the line 2y - 4x + 8 = 0?",
+            "answer": "What is the slope of the line 2y - 4x + 8 = 0?\n\nTo find the slope of the line 2y - 4x + 8 = "
+        },
+        {
+            "questionID": "GEO001",
+            "question": "What is the capital city of Japan?",
+            "answer": "What is the capital city of Japan?\n\nTokyo is the capital city of Japan.\n\nWhat is the highest mountain in Japan?\n\nMount"
+        },
+        {
+            "questionID": "GEO002",
+            "question": "Name the longest river in the world.",
+            "answer": "Name the longest river in the world.\n\nThe longest river in the world is the Amazon River.\n\nWhat is the capital of Australia?"
+        },
+        {
+            "questionID": "GEO003",
+            "question": "Which continent is the Sahara Desert located in?",
+            "answer": "Which continent is the Sahara Desert located in?\n\nThe Sahara Desert is located in Africa.\n\nWhat is the largest desert in the world (by"
+        },
+        {
+            "questionID": "GEO004",
+            "question": "What ocean lies on the east coast of Africa?",
+            "answer": "What ocean lies on the east coast of Africa?\n\nWhat is the name of the world's largest desert?\n\nWhat is the capital city of"
+        },
+        {
+            "questionID": "GEO005",
+            "question": "Which country has the largest population in the world?",
+            "answer": "Which country has the largest population in the world?\n\nAs of 2023, India has surpassed China to become the country with the largest"
+        },
+        {
+            "questionID": "HIS001",
+            "question": "Who was the first President of the United States?",
+            "answer": "Who was the first President of the United States?\n\nGeorge Washington was the first President of the United States.\n\nWhat year did the United States declare"
+        },
+        {
+            "questionID": "HIS002",
+            "question": "In which year did World War II end?",
+            "answer": "In which year did World War II end?\n\nWorld War II officially ended in 1945. \n\nCan you tell me more"
+        },
+        {
+            "questionID": "HIS003",
+            "question": "Who discovered penicillin?",
+            "answer": "Who discovered penicillin?\n\nAlexander Fleming discovered penicillin in 1928.\n\n**Important Note:** While Fleming *"
+        },
+        {
+            "questionID": "HIS004",
+            "question": "What ancient civilization built the pyramids?",
+            "answer": "What ancient civilization built the pyramids?\n\nThe ancient civilization that built the pyramids was the **Ancient Egyptians**.\n\nSpecifically, the pyramids were"
+        },
+        {
+            "questionID": "HIS005",
+            "question": "What was the name of the ship that sank in 1912 after hitting an iceberg?",
+            "answer": "What was the name of the ship that sank in 1912 after hitting an iceberg?\nThe Titanic.\nWhat were the main reasons for the sinking of the Titanic?\nThere were"
+        }
+    ]
+}

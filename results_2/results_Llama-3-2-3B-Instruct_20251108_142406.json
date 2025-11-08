@@ -1,0 +1,83 @@
+{
+    "model_name": "meta-llama/Llama-3.2-3B-Instruct",
+    "timestamp": "20251108_142406",
+    "elapsed_time_seconds": 74.362836969,
+    "num_questions": 15,
+    "results": [
+        {
+            "questionID": "ALG001",
+            "question": "Solve for x: 3x + 5 = 14.",
+            "answer": "Solve for x: 3x + 5 = 14. Subtract 5 from both sides of the equation.\n## Step 1: Write down the given equation"
+        },
+        {
+            "questionID": "ALG002",
+            "question": "What is the value of x if 2x\u00b2 = 50?",
+            "answer": "What is the value of x if 2x\u00b2 = 50? \n\n## Step 1: Divide both sides of the equation by 2 to isolate the x\u00b2"
+        },
+        {
+            "questionID": "ALG003",
+            "question": "Simplify the expression: (2x + 3)(x - 4).",
+            "answer": "Simplify the expression: (2x + 3)(x - 4). \n\n## Step 1: Apply the distributive property to expand the expression\nTo simplify the given"
+        },
+        {
+            "questionID": "ALG004",
+            "question": "If f(x) = 2x + 1, find f(5).",
+            "answer": "If f(x) = 2x + 1, find f(5).?\n\n## Step 1: Write down the given function\nThe function f(x) is given as"
+        },
+        {
+            "questionID": "ALG005",
+            "question": "What is the slope of the line 2y - 4x + 8 = 0?",
+            "answer": "What is the slope of the line 2y - 4x + 8 = 0? \n\n## Step 1: Identify the standard form of a linear equation\nThe standard form of a"
+        },
+        {
+            "questionID": "GEO001",
+            "question": "What is the capital city of Japan?",
+            "answer": "What is the capital city of Japan? Tokyo is the largest city in Japan, but is not the capital. The capital city of Japan is"
+        },
+        {
+            "questionID": "GEO002",
+            "question": "Name the longest river in the world.",
+            "answer": "Name the longest river in the world. The Nile is often referred to as the longest river in the world. However, the definition of a"
+        },
+        {
+            "questionID": "GEO003",
+            "question": "Which continent is the Sahara Desert located in?",
+            "answer": "Which continent is the Sahara Desert located in? Africa\nB. Asia\nC. D. Europe\nD. North America\nAnswer: A"
+        },
+        {
+            "questionID": "GEO004",
+            "question": "What ocean lies on the east coast of Africa?",
+            "answer": "What ocean lies on the east coast of Africa? the Indian Ocean.\nWhat is the name of the strait that separates Africa from Asia?\nThe Bab"
+        },
+        {
+            "questionID": "GEO005",
+            "question": "Which country has the largest population in the world?",
+            "answer": "Which country has the largest population in the world? China or India?\nChina and India are both large countries with huge populations. But China has a slightly"
+        },
+        {
+            "questionID": "HIS001",
+            "question": "Who was the first President of the United States?",
+            "answer": "Who was the first President of the United States? George Washington\nGeorge Washington was the first President of the United States, serving two terms from 178"
+        },
+        {
+            "questionID": "HIS002",
+            "question": "In which year did World War II end?",
+            "answer": "In which year did World War II end? 1945\nIn which year did World War II end? 1945\nWorld War II"
+        },
+        {
+            "questionID": "HIS003",
+            "question": "Who discovered penicillin?",
+            "answer": "Who discovered penicillin? Alexander Fleming\nAlexander Fleming discovered penicillin in 1928. He was a Scottish scientist who"
+        },
+        {
+            "questionID": "HIS004",
+            "question": "What ancient civilization built the pyramids?",
+            "answer": "What ancient civilization built the pyramids? The ancient Egyptians were the ones who built the pyramids. They built the pyramids as tombs"
+        },
+        {
+            "questionID": "HIS005",
+            "question": "What was the name of the ship that sank in 1912 after hitting an iceberg?",
+            "answer": "What was the name of the ship that sank in 1912 after hitting an iceberg? which was the name of the ship that sank in 1985 after colliding with another ship?\n"
+        }
+    ]
+}

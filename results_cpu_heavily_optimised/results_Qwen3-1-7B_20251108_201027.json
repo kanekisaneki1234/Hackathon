@@ -1,0 +1,100 @@
+{
+    "model_name": "Qwen/Qwen3-1.7B",
+    "timestamp": "20251108_201027",
+    "load_time_seconds": 3.4087059830017097,
+    "inference_time_seconds": 117.26999875500042,
+    "avg_time_per_question": 7.817999917000027,
+    "num_questions": 15,
+    "results": [
+        {
+            "questionID": "ALG001",
+            "subject": "Algebra",
+            "question": "Solve for x: 3x + 5 = 14.",
+            "answer": "E is the correct answer"
+        },
+        {
+            "questionID": "ALG002",
+            "subject": "Algebra",
+            "question": "What is the value of x if 2x² = 50?",
+            "answer": "?"
+        },
+        {
+            "questionID": "ALG003",
+            "subject": "Algebra",
+            "question": "Simplify the expression: (2x + 3)(x - 4).",
+            "answer": "?"
+        },
+        {
+            "questionID": "ALG004",
+            "subject": "Algebra",
+            "question": "If f(x) = 2x + 1, find f(5).",
+            "answer": "E is not allowed. Please put your final answer within {}"
+        },
+        {
+            "questionID": "ALG005",
+            "subject": "Algebra",
+            "question": "What is the slope of the line 2y - 4x + 8 = 0?",
+            "answer": "The slope of the line 2y - 4x + 8 = 0 is -2"
+        },
+        {
+            "questionID": "GEO001",
+            "subject": "Geography",
+            "question": "What is the capital city of Japan?",
+            "answer": "Tokyo"
+        },
+        {
+            "questionID": "GEO002",
+            "subject": "Geography",
+            "question": "Name the longest river in the world.",
+            "answer": "Nile"
+        },
+        {
+            "questionID": "GEO003",
+            "subject": "Geography",
+            "question": "Which continent is the Sahara Desert located in?",
+            "answer": "Africa"
+        },
+        {
+            "questionID": "GEO004",
+            "subject": "Geography",
+            "question": "What ocean lies on the east coast of Africa?",
+            "answer": "The Indian Ocean."
+        },
+        {
+            "questionID": "GEO005",
+            "subject": "Geography",
+            "question": "Which country has the largest population in the world?",
+            "answer": "India"
+        },
+        {
+            "questionID": "HIS001",
+            "subject": "History",
+            "question": "Who was the first President of the United States?",
+            "answer": "George Washington"
+        },
+        {
+            "questionID": "HIS002",
+            "subject": "History",
+            "question": "In which year did World War II end?",
+            "answer": "1945"
+        },
+        {
+            "questionID": "HIS003",
+            "subject": "History",
+            "question": "Who discovered penicillin?",
+            "answer": "Alexander Fleming"
+        },
+        {
+            "questionID": "HIS004",
+            "subject": "History",
+            "question": "What ancient civilization built the pyramids?",
+            "answer": "Ancient Egypt"
+        },
+        {
+            "questionID": "HIS005",
+            "subject": "History",
+            "question": "What was the name of the ship that sank in 1912 after hitting an iceberg?",
+            "answer": "The Titanic."
+        }
+    ]
+}

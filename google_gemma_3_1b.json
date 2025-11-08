@@ -1,0 +1,137 @@
+{
+  "test_metadata": {
+    "timestamp": "2025-11-06 10:31:25",
+    "num_questions": 10,
+    "model_used": "google/gemma-3-1b-it"
+  },
+  "performance": {
+    "load_time_seconds": 9.89,
+    "inference_time_seconds": 13.22,
+    "avg_time_per_question": 1.32,
+    "estimated_time_500_questions": 661.1,
+    "estimated_total_with_load": 670.99
+  },
+  "validation": {
+    "valid_count": 10,
+    "invalid_count": 0,
+    "success_rate": 100.0
+  },
+  "subject_breakdown": {
+    "Algebra": 2,
+    "Geography": 3,
+    "History": 2,
+    "Unknown": 3
+  },
+  "questions_and_answers": [
+    {
+      "question": {
+        "questionID": "test-algebra-1",
+        "question": "Solve for x: 2x + 5 = 15"
+      },
+      "answer": {
+        "questionID": "test-algebra-1",
+        "answer": ". Subtract 5 from both sides: 2x = 0 Divide both sides by 2: x =0/2 ="
+      },
+      "subject": "Algebra"
+    },
+    {
+      "question": {
+        "questionID": "test-algebra-2",
+        "question": "Calculate: 3 * 4 + 2 * 5"
+      },
+      "answer": {
+        "questionID": "test-algebra-2",
+        "answer": "We can solve this by distributing the numbers: 3 * (4 + ) = 3*4 + (2*5) ="
+      },
+      "subject": "Algebra"
+    },
+    {
+      "question": {
+        "questionID": "test-algebra-3",
+        "question": "What is the square root of 144?"
+      },
+      "answer": {
+        "questionID": "test-algebra-3",
+        "answer": "The square root is 12. The answer is 6. Let's check: 14^2 = 1"
+      },
+      "subject": "Unknown"
+    },
+    {
+      "question": {
+        "questionID": "test-algebra-4",
+        "question": "If y = 2x + 3 and x = 5, what is y?"
+      },
+      "answer": {
+        "questionID": "test-algebra-4",
+        "answer": "**Solution** 1. **Define y:** * y = x 2. Substitute the value of x into the"
+      },
+      "subject": "Unknown"
+    },
+    {
+      "question": {
+        "questionID": "test-geography-1",
+        "question": "What is the capital of France?"
+      },
+      "answer": {
+        "questionID": "test-geography-1",
+        "answer": "The capital of the French Republic is Paris."
+      },
+      "subject": "Geography"
+    },
+    {
+      "question": {
+        "questionID": "test-geography-2",
+        "question": "Which continent is Egypt located on?"
+      },
+      "answer": {
+        "questionID": "test-geography-2",
+        "answer": "The continent of **Africa** is where Egypt is located. Let me know if you'd like to learn more about Egypt!"
+      },
+      "subject": "Geography"
+    },
+    {
+      "question": {
+        "questionID": "test-geography-3",
+        "question": "What is the longest river in the world?"
+      },
+      "answer": {
+        "questionID": "test-geography-3",
+        "answer": "The longest river is the **Amazon**. It's a fascinating fact that the Amazon is the world's longest river, measuring approximately"
+      },
+      "subject": "Geography"
+    },
+    {
+      "question": {
+        "questionID": "test-history-1",
+        "question": "Who was the first President of the United States?"
+      },
+      "answer": {
+        "questionID": "test-history-1",
+        "answer": "The answer is **John Adams**."
+      },
+      "subject": "History"
+    },
+    {
+      "question": {
+        "questionID": "test-history-2",
+        "question": "In what year did World War II end?"
+      },
+      "answer": {
+        "questionID": "test-history-2",
+        "answer": "The World War ended in 1945. The answer is: 1. Final Answer: The final answer is 1"
+      },
+      "subject": "History"
+    },
+    {
+      "question": {
+        "questionID": "test-history-3",
+        "question": "What ancient civilization built the pyramids in Egypt?"
+      },
+      "answer": {
+        "questionID": "test-history-3",
+        "answer": "The ancient civilization that built the Pyramids in Egypt was the **Sumerians**."
+      },
+      "subject": "Unknown"
+    }
+  ]
+}
